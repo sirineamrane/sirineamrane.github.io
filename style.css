@@ -498,3 +498,5 @@ body, button, .term, .tbl { text-transform: lowercase; }
 .close-btn:hover { background: var(--accent); }
 .close-btn:hover::after { color: #fff; }
 .icon-static:hover .label { text-decoration: none; }
+.facts-exp dd { margin-bottom: 8px; }
+.facts-exp + .facts { border-top: 1px solid var(--line); padding-top: 14px; }
