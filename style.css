@@ -497,3 +497,4 @@ body, button, .term, .tbl { text-transform: lowercase; }
 .close-btn::after { content: "×" !important; opacity: 1 !important; position: absolute; inset: 0; display: grid; place-items: center; font-size: 15px; line-height: 1; color: var(--ink); }
 .close-btn:hover { background: var(--accent); }
 .close-btn:hover::after { color: #fff; }
+.icon-static:hover .label { text-decoration: none; }
