@@ -451,7 +451,7 @@ body, button, .term, .tbl { text-transform: lowercase; }
 }
 .record::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 30deg, transparent 0 10%, rgba(255,255,255,.12) 14%, transparent 20% 60%, rgba(255,255,255,.08) 64%, transparent 70%); }
 .record-label { width: 52px; text-align: center; font-size: 8px; line-height: 1.15; font-weight: 700; color: #111; z-index: 1; margin-top: 18px; word-break: break-word; }
-.deck.playing .record { animation: spin 1.8s linear infinite; }
+.deck.playing .record { animation: spin 4s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .tonearm { position: absolute; right: 175px; top: 30px; width: 40px; height: 200px; transform-origin: 20px 20px; transform: rotate(-4deg); transition: transform .8s cubic-bezier(.5,0,.3,1); }
 .deck.loaded .tonearm { transform: rotate(40deg); }
