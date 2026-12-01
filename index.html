@@ -198,6 +198,12 @@
       <p>CUDA reimplementations of FlashAttention v2 and AWQ 4-bit quantization, built at kernel level to understand the hardware mechanics, not just call the API.</p>
       <p class="tags">CUDA · IO-aware tiling · Online softmax · Weight quantization</p>
     </article>
+    <article class="entry">
+      <div class="entry-head"><span class="num">03</span><h3>Reverse-engineering Duqu</h3></div>
+      <p>A hands-on analysis of an early variant of Duqu, the 2011 cyber-espionage malware linked to Stuxnet. Working in both kernel mode and user mode, I traced how its small rootkit driver hooks into the system to load an encrypted payload, reversed the custom stream cipher it uses to decrypt that payload in memory, and uncovered how it hides its calls to Windows functions behind hashed names.</p>
+      <p>I then followed its stealthy injection technique: instead of hollowing out an entire legitimate process, it maps a small block of code into a running svchost.exe through shared memory sections, which I observed and caught with memory-scanning tools.</p>
+      <p class="tags">Windows kernel · Malware analysis · Reverse engineering · Process injection · Memory forensics</p>
+    </article>
     <p class="win-foot"><a href="https://github.com/sirineamrane" target="_blank" rel="noopener">More on github.com/sirineamrane ↗</a></p>
     </div>
     <div class="tab-pane" data-pane="res" hidden>
