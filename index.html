@@ -51,11 +51,6 @@
       <span class="label">When I'm not on my computer</span>
     </button>
 
-    <button class="icon" data-open="sappho" style="--x:88%;--y:30%">
-      <span class="ico ico-img ico-img-tall"><img src="sappho_thumb.jpg" alt=""></span>
-      <span class="label">gallery</span>
-    </button>
-
     <button class="icon" data-open="music" style="--x:6%;--y:72%">
       <span class="ico ico-mp3"><i>♪</i></span>
       <span class="label">record_player</span>
@@ -142,46 +137,6 @@
     </figure>
   </template>
 
-  <template id="tpl-sappho" data-title="gallery" data-w="460">
-    <div class="slideshow">
-      <div class="slides">
-        <figure class="slide">
-          <img src="sappho.jpg" alt="Woman with wax tablets and stylus, Pompeii, c. 50 AD." loading="lazy">
-          <figcaption>Woman with wax tablets and stylus, Pompeii, c. 50 AD.</figcaption>
-        </figure>
-        <figure class="slide" hidden>
-          <img src="gallery/g1_sabratha.jpg" alt="Basilica of Justinian, Sabratha (Libya). Floor mosaic with peacocks and vines." loading="lazy">
-          <figcaption>Basilica of Justinian, Sabratha (Libya). Floor mosaic with peacocks and vines.</figcaption>
-        </figure>
-        <figure class="slide" hidden>
-          <img src="gallery/g2_centaur.jpg" alt="Silver centaur, Seleucid Empire, c. 160 BC. Gilded silver, Kunsthistorisches Museum, Vienna." loading="lazy">
-          <figcaption>Silver centaur, Seleucid Empire, c. 160 BC. Gilded silver, Kunsthistorisches Museum, Vienna.</figcaption>
-        </figure>
-        <figure class="slide" hidden>
-          <img src="gallery/g3_vatican.jpg" alt="Spiral staircase, Vatican Museums." loading="lazy">
-          <figcaption>Spiral staircase, Vatican Museums.</figcaption>
-        </figure>
-        <figure class="slide" hidden>
-          <img src="gallery/g4_cherubim.jpg" alt="Cherubim, Byzantine mosaic, Cappella Palatina, Palermo." loading="lazy">
-          <figcaption>Cherubim, Byzantine mosaic, Cappella Palatina, Palermo.</figcaption>
-        </figure>
-        <figure class="slide" hidden>
-          <img src="gallery/g5_theodora.jpg" alt="Corteo di Teodora, c. 520 – 547, mosaic. Basilica di San Vitale, Ravenna." loading="lazy">
-          <figcaption>Corteo di Teodora, c. 520 – 547, mosaic. Basilica di San Vitale, Ravenna.</figcaption>
-        </figure>
-        <figure class="slide" hidden>
-          <img src="gallery/g6_chora.jpg" alt="Virgin and Child with angels, dome fresco, Chora Church (Kariye), Istanbul." loading="lazy">
-          <figcaption>Virgin and Child with angels, dome fresco, Chora Church (Kariye), Istanbul.</figcaption>
-        </figure>
-      </div>
-      <div class="slide-nav">
-        <button class="slide-btn" data-dir="-1" aria-label="Previous">←</button>
-        <span class="slide-count">1 / 7</span>
-        <button class="slide-btn" data-dir="1" aria-label="Next">→</button>
-      </div>
-    </div>
-  </template>
-
   <template id="tpl-work" data-title="Lab" data-w="580">
     <div class="tabs" role="tablist">
       <button class="tab on" data-tab="exp">Projects</button>
@@ -219,8 +174,13 @@
     </div>
   </template>
 
-  <template id="tpl-hobbies" data-title="When I'm not on my computer" data-w="500">
-    <div class="folder-path">~/not_on_my_computer</div>
+  <template id="tpl-hobbies" data-title="When I'm not on my computer" data-w="520">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="pastimes">Pastimes</button>
+      <button class="tab" data-tab="gallery">Gallery</button>
+    </div>
+    <div class="tab-pane" data-pane="pastimes">
+      <div class="folder-path">~/not_on_my_computer</div>
     <div class="hobbies">
       <article class="entry"><div class="entry-head"><span class="num">❖</span><h3>Collecting antiquities</h3></div>
         <p>I collect antiquities, especially Eastern Roman (Byzantine) and Numidian pieces, and more broadly the art of the Mediterranean world. I love how much an object says about the people, the power and the beliefs of its time.</p></article>
@@ -232,6 +192,46 @@
         <p>Defense technology, dual-use systems, the intersection of engineering and strategy. I follow the field closely.</p></article>
       <article class="entry"><div class="entry-head"><span class="num">◉</span><h3>Low-Level Security</h3></div>
         <p>Where my journey in CS started. I love system and low-level security, CPU/RAM/kernel internals. Beyond the skills, it builds a mindset: deconstruct what's in front of you, find what's underneath, find the workaround, and don't stop when it stops making sense.</p></article>
+    </div>
+    </div>
+    <div class="tab-pane tab-gallery" data-pane="gallery" hidden>
+      <div class="slideshow">
+      <div class="slides">
+        <figure class="slide">
+          <img src="sappho.jpg" alt="Woman with wax tablets and stylus, Pompeii, c. 50 AD." loading="lazy">
+          <figcaption>Woman with wax tablets and stylus, Pompeii, c. 50 AD.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g1_sabratha.jpg" alt="Basilica of Justinian, Sabratha (Libya). Floor mosaic with peacocks and vines." loading="lazy">
+          <figcaption>Basilica of Justinian, Sabratha (Libya). Floor mosaic with peacocks and vines.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g2_centaur.jpg" alt="Silver centaur, Seleucid Empire, c. 160 BC. Gilded silver, Kunsthistorisches Museum, Vienna." loading="lazy">
+          <figcaption>Silver centaur, Seleucid Empire, c. 160 BC. Gilded silver, Kunsthistorisches Museum, Vienna.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g3_vatican.jpg" alt="Spiral staircase, Vatican Museums." loading="lazy">
+          <figcaption>Spiral staircase, Vatican Museums.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g4_cherubim.jpg" alt="Cherubim, Byzantine mosaic, Cappella Palatina, Palermo." loading="lazy">
+          <figcaption>Cherubim, Byzantine mosaic, Cappella Palatina, Palermo.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g5_theodora.jpg" alt="Corteo di Teodora, c. 520 – 547, mosaic. Basilica di San Vitale, Ravenna." loading="lazy">
+          <figcaption>Corteo di Teodora, c. 520 – 547, mosaic. Basilica di San Vitale, Ravenna.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g6_chora.jpg" alt="Virgin and Child with angels, dome fresco, Chora Church (Kariye), Istanbul." loading="lazy">
+          <figcaption>Virgin and Child with angels, dome fresco, Chora Church (Kariye), Istanbul.</figcaption>
+        </figure>
+      </div>
+      <div class="slide-nav">
+        <button class="slide-btn" data-dir="-1" aria-label="Previous">←</button>
+        <span class="slide-count">1 / 7</span>
+        <button class="slide-btn" data-dir="1" aria-label="Next">→</button>
+      </div>
+    </div>
     </div>
   </template>
 

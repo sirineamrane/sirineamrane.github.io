@@ -500,3 +500,4 @@ body, button, .term, .tbl { text-transform: lowercase; }
 .icon-static:hover .label { text-decoration: none; }
 .facts-exp dd { margin-bottom: 8px; }
 .facts-exp + .facts { border-top: 1px solid var(--line); padding-top: 14px; }
+.tab-gallery .slideshow { margin: -14px -20px -20px; }

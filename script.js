@@ -133,8 +133,9 @@
   });
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-    const win = openWins.get('sappho');
-    if (win && win.classList.contains('active')) showSlide(win, e.key === 'ArrowRight' ? 1 : -1);
+    const win = document.querySelector('.window.active');
+    const pane = win && win.querySelector('.slideshow');
+    if (pane && !pane.closest('[hidden]')) showSlide(win, e.key === 'ArrowRight' ? 1 : -1);
   });
 
   /* ─── Record player (Spotify iFrame API) ─── */
