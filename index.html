@@ -189,22 +189,12 @@
     </div>
     <div class="tab-pane" data-pane="exp">
       <article class="entry">
-      <div class="entry-head"><span class="num">01</span><h3>AI Systems Developer, Independent</h3><span class="badge">2026 → now</span></div>
-      <p>Building, deploying and securing autonomous multi-agent systems and their infrastructure for different clients: retrieval, runtime controls, least privilege, zero standing privileges, human-in-the-loop, egress policy, A/B latency ladder.</p>
-      <p class="tags">The Independents Group (Paris) · Bureau Béatrice (Dubai)</p>
-    </article>
-    <article class="entry">
-      <div class="entry-head"><span class="num">02</span><h3>AI Developer, Lenshift</h3><span class="badge">2023 → now</span></div>
-      <p>Built and optimised reusable generative inference pipelines (TouchDesigner + StreamDiffusion) for constrained hardware, running at 24 fps on local GPUs via TensorRT, quantization, batching and LCM/Turbo models. Built multimodal RAG pipelines with source grounding to prevent hallucinated references.</p>
-      <p class="tags">Cartier · MAC · Vacheron Constantin · Audemars Piguet · Porsche · ADS-B Dark Marine · KIKO · Cheikh Zayed National Museum</p>
-    </article>
-    <article class="entry">
-      <div class="entry-head"><span class="num">03</span><h3>Red Team Agent for LLMs</h3></div>
+      <div class="entry-head"><span class="num">01</span><h3>Red Team Agent for LLMs</h3></div>
       <p>An autonomous AI agent that systematically probes language models for vulnerabilities, jailbreaks, and alignment failures, automating what human red teamers do manually, at scale.</p>
       <p class="tags">Adversarial prompting · Jailbreak elicitation · Multi-turn attack chains · Behavioral evaluation</p>
     </article>
     <article class="entry">
-      <div class="entry-head"><span class="num">04</span><h3>Kernels, from scratch</h3></div>
+      <div class="entry-head"><span class="num">02</span><h3>Kernels, from scratch</h3></div>
       <p>CUDA reimplementations of FlashAttention v2 and AWQ 4-bit quantization, built at kernel level to understand the hardware mechanics, not just call the API.</p>
       <p class="tags">CUDA · IO-aware tiling · Online softmax · Weight quantization</p>
     </article>
@@ -213,11 +203,12 @@
     <div class="tab-pane" data-pane="res" hidden>
     <article class="entry">
       <div class="entry-head">
-        <h3>Machine Learning for Bronchiolitis Severity Prediction in Infants</h3>
-        <span class="badge">in progress</span>
+        <h3>Measuring the Closed-Loop Detection Budget of Coordinated Multi-Sensor Spoofing on Real Autopilot Firmware</h3>
+        <span class="badge">paper in prep</span>
       </div>
-      <p>An ongoing research project at CHU Mustapha Bacha (Algiers), Pediatric Service, applying machine learning to predict bronchiolitis severity and clinical outcomes in infants. Conducted in collaboration with an Assistant Professor in Pediatrics, the project explores how predictive models can support triage and decision-making in a real-world hospital setting.</p>
-      <p class="tags">Machine Learning · Clinical Data · Pediatrics · Python</p>
+      <p>The Kalman filter that fuses a drone's sensors is a shared attack surface: a spoof that keeps its lies mutually consistent and drifts slowly stays under the innovation gate, which only rejects single outliers. I measure what that evasion costs in closed loop on real autopilot firmware, with physical displacement read against simulator ground truth.</p>
+      <p>A coordinated GPS+IMU spoof on ArduPilot (EKF3) displaces the vehicle 37.7 ± 0.3 m over 20 runs while the gate stays blind for ~36 s, and the same attack transfers to PX4's independent EKF2 (~224 m, gate blind), so the flaw is architectural. A single remote GPS signal spoofing position and Doppler is just as stealthy, with no proximity needed. On the defense side, a velocity-consistency monitor catches the coordinated attack at ~4.3 s, and I map the layered defense ladder up to the external reference it ultimately requires.</p>
+      <p class="tags">DefTech · UAV security · Sensor spoofing · Kalman filters · ArduPilot · PX4 · SITL</p>
     </article>
     <p class="win-foot"><a href="https://scholar.google.com/citations?user=sirineamrane" target="_blank" rel="noopener">Google Scholar ↗</a></p>
     </div>
