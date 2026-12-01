@@ -36,11 +36,6 @@
       <span class="label">About_Me.txt</span>
     </button>
 
-    <button class="icon" data-open="portrait" style="--x:14%;--y:5%">
-      <span class="ico ico-img"><img src="sirine_thumb.jpg" alt=""></span>
-      <span class="label">sirine.jpg</span>
-    </button>
-
     <button class="icon" data-open="work" style="--x:4%;--y:27%">
       <span class="ico ico-folder"></span>
       <span class="label">Lab</span>
@@ -129,12 +124,6 @@
         <dt>Languages</dt><dd>French (native) · English (bilingual) · German (B2)</dd>
       </dl>
     </div>
-  </template>
-
-  <template id="tpl-portrait" data-title="sirine.jpg" data-w="340">
-    <figure class="photo">
-      <img src="sirine.jpg" alt="Sirine Amrane">
-    </figure>
   </template>
 
   <template id="tpl-work" data-title="Lab" data-w="580">
@@ -303,7 +292,13 @@
 
   <template id="tpl-cv" data-title="CV.pdf" data-w="580">
     <div class="doc doc-paper">
-      <h3>Rania-Sirine Amrane</h3>
+      <div class="cv-head">
+        <img src="sirine.jpg" alt="Sirine Amrane" class="cv-photo">
+        <div>
+          <h3>Rania-Sirine Amrane</h3>
+          <p class="muted">Agentic &amp; systems security · Paris, France</p>
+        </div>
+      </div>
       <dl class="facts facts-exp">
         <dt>Experience</dt><dd><b>AI Systems Developer, Independent</b> · 2026 – present<br>Build, deploy and secure autonomous multi-agent systems and their infrastructure for clients: retrieval, runtime controls, least privilege, zero standing privileges, human-in-the-loop, egress policy.<br><span class="muted">The Independents Group (Paris) · Bureau Béatrice (Dubai)</span></dd>
         <dt></dt><dd><b>AI Developer, Lenshift</b> · 2023 – present<br>Built and optimised generative inference pipelines (TouchDesigner + StreamDiffusion) running at 24 fps on local GPUs via TensorRT, quantization and batching; built multimodal RAG pipelines with source grounding.<br><span class="muted">Cartier · MAC · Vacheron Constantin · Audemars Piguet · Porsche · KIKO…</span></dd>

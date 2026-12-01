@@ -501,3 +501,7 @@ body, button, .term, .tbl { text-transform: lowercase; }
 .facts-exp dd { margin-bottom: 8px; }
 .facts-exp + .facts { border-top: 1px solid var(--line); padding-top: 14px; }
 .tab-gallery .slideshow { margin: -14px -20px -20px; }
+.cv-head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+.cv-head h3 { margin: 0 0 4px; }
+.cv-head p { margin: 0; font-size: 13px; }
+.cv-photo { width: 84px; height: 84px; object-fit: cover; border: 1.5px solid var(--line); box-shadow: 2px 2px 0 var(--line); flex: none; }
