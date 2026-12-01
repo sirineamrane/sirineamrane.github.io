@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sirine amrane</title>
+  <meta name="description" content="Sirine Amrane, Computer Science student. Agentic &amp; systems security, OS and low-level security.">
+  <meta property="og:title" content="Sirine Amrane">
+  <meta property="og:description" content="Agentic &amp; systems security · OS &amp; low-level security">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="sirine.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23111'/><text x='16' y='22' font-family='Arial' font-size='15' fill='%23fff' text-anchor='middle'>SA</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ MENU BAR ═══ -->
+  <header class="menubar">
+    <div class="menubar-left">
+      <button class="mb-item mb-name" data-open="about">Sirine A.</button>
+      <button class="mb-item" data-open="about">Info</button>
+      <button class="mb-item" data-open="work">Lab</button>
+      <button class="mb-item" data-open="contact">Contact</button>
+    </div>
+    <div class="menubar-right">
+      <button class="mb-item" id="tidyBtn" title="Put icons back in place">Tidy up</button>
+      <span class="mb-item mb-clock" id="clock"></span>
+    </div>
+  </header>
+
+  <!-- ═══ DESKTOP ═══ -->
+  <main class="desktop" id="desktop">
+
+    <button class="icon" data-open="about" style="--x:4%;--y:6%">
+      <span class="ico ico-txt"><i>TXT</i></span>
+      <span class="label">About_Me.txt</span>
+    </button>
+
+    <button class="icon" data-open="portrait" style="--x:14%;--y:5%">
+      <span class="ico ico-img"><img src="sirine_thumb.jpg" alt=""></span>
+      <span class="label">sirine.jpg</span>
+    </button>
+
+    <button class="icon" data-open="work" style="--x:4%;--y:27%">
+      <span class="ico ico-folder"></span>
+      <span class="label">Lab</span>
+    </button>
+
+    <button class="icon" data-open="hobbies" style="--x:4%;--y:49%">
+      <span class="ico ico-folder ico-folder-alt"></span>
+      <span class="label">When I'm not on my computer</span>
+    </button>
+
+    <button class="icon" data-open="sappho" style="--x:88%;--y:30%">
+      <span class="ico ico-img ico-img-tall"><img src="sappho_thumb.jpg" alt=""></span>
+      <span class="label">gallery</span>
+    </button>
+
+    <button class="icon" data-open="music" style="--x:6%;--y:72%">
+      <span class="ico ico-mp3"><i>♪</i></span>
+      <span class="label">record_player</span>
+    </button>
+
+    <button class="icon" data-open="cv" style="--x:76%;--y:35%">
+      <span class="ico ico-pdf"><i>PDF</i></span>
+      <span class="label">CV.pdf</span>
+    </button>
+
+    <button class="icon" data-open="ghidra" style="--x:64.5%;--y:4%">
+      <span class="ico ico-app app-ghidra"><i>Gh</i></span>
+      <span class="label">Ghidra</span>
+    </button>
+
+    <button class="icon" data-open="x64dbg" style="--x:64.5%;--y:21%">
+      <span class="ico ico-app app-x64"><i>x64</i></span>
+      <span class="label">x64dbg</span>
+    </button>
+
+    <button class="icon" data-open="sysmon" style="--x:30%;--y:79%">
+      <span class="ico ico-app app-sysmon"><i>SM</i></span>
+      <span class="label">Sysmon</span>
+    </button>
+
+    <button class="icon" data-open="volatility" style="--x:38%;--y:79%">
+      <span class="ico ico-app app-vol"><i>Vol</i></span>
+      <span class="label">Volatility</span>
+    </button>
+
+    <button class="icon" data-open="remnux" style="--x:46%;--y:79%">
+      <span class="ico ico-app app-remnux"><i>$_</i></span>
+      <span class="label">REMnux</span>
+    </button>
+
+    <a class="icon" href="https://www.tumblr.com" target="_blank" rel="noopener" style="--x:64.5%;--y:74%">
+      <span class="ico ico-link ico-tumblr"><i>t</i></span>
+      <span class="label">Tumblr.url</span>
+    </a>
+
+    <button class="icon" data-open="contact" style="--x:76%;--y:56%">
+      <span class="ico ico-folder"></span>
+      <span class="label">Send me a message</span>
+    </button>
+
+    <button class="icon" data-open="trash" style="--x:89%;--y:82%">
+      <span class="ico ico-trash"></span>
+      <span class="label">Trash</span>
+    </button>
+
+  </main>
+
+  <div id="windows"></div>
+
+  <!-- SGD cursor particles -->
+  <div class="od" id="od0"></div>
+  <div class="od" id="od1"></div>
+  <div class="od" id="od2"></div>
+  <div class="od" id="od3"></div>
+
+
+  <!-- ═══════════ WINDOW CONTENTS ═══════════ -->
+
+  <template id="tpl-about" data-title="About_Me.txt" data-w="540">
+    <div class="doc">
+      <p class="lead">I'm Sirine, a third-year Computer Science student with a background in agentic &amp; systems security. I currently design and secure AI agent systems for luxury brands.</p>
+      <p>I'm strongly interested in LLMs in the cybersecurity landscape and their geopolitical implications: <span class="keep-case">APTs</span> and state-sponsored malware, model security &amp; safety, data sovereignty and hybrid warfare in general.</p>
+      <p>I'm a hugely optimistic person and I deeply enjoy my field. I thrive on collaboration and on the process more than the result, and I deliberately seek out challenges that stretch my limits and let me contribute to something big and highly stimulating. Nothing matters to me as much as learning, again and again, and experimenting.</p>
+      <p>When I'm not on my computer, I'm a violinist and an antiquities collector, with a soft spot for Eastern Roman (Byzantine) and Numidian art.</p>
+      <dl class="facts">
+        <dt>Currently</dt><dd>BSc (Hons) Computer Science, University of Hertfordshire · expected May 2027</dd>
+        <dt>Focus</dt><dd>Agentic AI security · LLM security · OS &amp; low-level security · Malware · <span class="keep-case">OSINT / GEOINT</span></dd>
+        <dt>Pastimes</dt><dd>Violin · Antiquities · Defense &amp; international security · Military history · Soccer</dd>
+        <dt>Causes</dt><dd>Women &amp; queer safety, security &amp; legal rights, especially in the <span class="keep-case">MENA</span> region</dd>
+        <dt>Based in</dt><dd>Albertville, FR</dd>
+        <dt>Languages</dt><dd>French (native) · English (bilingual) · German (B2)</dd>
+      </dl>
+    </div>
+  </template>
+
+  <template id="tpl-portrait" data-title="sirine.jpg" data-w="340">
+    <figure class="photo">
+      <img src="sirine.jpg" alt="Sirine Amrane">
+    </figure>
+  </template>
+
+  <template id="tpl-sappho" data-title="gallery" data-w="460">
+    <div class="slideshow">
+      <div class="slides">
+        <figure class="slide">
+          <img src="sappho.jpg" alt="Woman with wax tablets and stylus, Pompeii, c. 50 AD." loading="lazy">
+          <figcaption>Woman with wax tablets and stylus, Pompeii, c. 50 AD.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g1_sabratha.jpg" alt="Basilica of Justinian, Sabratha (Libya). Floor mosaic with peacocks and vines." loading="lazy">
+          <figcaption>Basilica of Justinian, Sabratha (Libya). Floor mosaic with peacocks and vines.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g2_centaur.jpg" alt="Silver centaur, Seleucid Empire, c. 160 BC. Gilded silver, Kunsthistorisches Museum, Vienna." loading="lazy">
+          <figcaption>Silver centaur, Seleucid Empire, c. 160 BC. Gilded silver, Kunsthistorisches Museum, Vienna.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g3_vatican.jpg" alt="Spiral staircase, Vatican Museums." loading="lazy">
+          <figcaption>Spiral staircase, Vatican Museums.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g4_cherubim.jpg" alt="Cherubim, Byzantine mosaic, Cappella Palatina, Palermo." loading="lazy">
+          <figcaption>Cherubim, Byzantine mosaic, Cappella Palatina, Palermo.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g5_theodora.jpg" alt="Corteo di Teodora, c. 520 – 547, mosaic. Basilica di San Vitale, Ravenna." loading="lazy">
+          <figcaption>Corteo di Teodora, c. 520 – 547, mosaic. Basilica di San Vitale, Ravenna.</figcaption>
+        </figure>
+        <figure class="slide" hidden>
+          <img src="gallery/g6_chora.jpg" alt="Virgin and Child with angels, dome fresco, Chora Church (Kariye), Istanbul." loading="lazy">
+          <figcaption>Virgin and Child with angels, dome fresco, Chora Church (Kariye), Istanbul.</figcaption>
+        </figure>
+      </div>
+      <div class="slide-nav">
+        <button class="slide-btn" data-dir="-1" aria-label="Previous">←</button>
+        <span class="slide-count">1 / 7</span>
+        <button class="slide-btn" data-dir="1" aria-label="Next">→</button>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-work" data-title="Lab" data-w="580">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="exp">Projects</button>
+      <button class="tab" data-tab="res">Research</button>
+    </div>
+    <div class="tab-pane" data-pane="exp">
+      <article class="entry">
+      <div class="entry-head"><span class="num">01</span><h3>AI Systems Developer, Independent</h3><span class="badge">2026 → now</span></div>
+      <p>Building, deploying and securing autonomous multi-agent systems and their infrastructure for different clients: retrieval, runtime controls, least privilege, zero standing privileges, human-in-the-loop, egress policy, A/B latency ladder.</p>
+      <p class="tags">The Independents Group (Paris) · Bureau Béatrice (Dubai)</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head"><span class="num">02</span><h3>AI Developer, Lenshift</h3><span class="badge">2023 → now</span></div>
+      <p>Built and optimised reusable generative inference pipelines (TouchDesigner + StreamDiffusion) for constrained hardware, running at 24 fps on local GPUs via TensorRT, quantization, batching and LCM/Turbo models. Built multimodal RAG pipelines with source grounding to prevent hallucinated references.</p>
+      <p class="tags">Cartier · MAC · Vacheron Constantin · Audemars Piguet · Porsche · ADS-B Dark Marine · KIKO · Cheikh Zayed National Museum</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head"><span class="num">03</span><h3>Red Team Agent for LLMs</h3></div>
+      <p>An autonomous AI agent that systematically probes language models for vulnerabilities, jailbreaks, and alignment failures, automating what human red teamers do manually, at scale.</p>
+      <p class="tags">Adversarial prompting · Jailbreak elicitation · Multi-turn attack chains · Behavioral evaluation</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head"><span class="num">04</span><h3>Kernels, from scratch</h3></div>
+      <p>CUDA reimplementations of FlashAttention v2 and AWQ 4-bit quantization, built at kernel level to understand the hardware mechanics, not just call the API.</p>
+      <p class="tags">CUDA · IO-aware tiling · Online softmax · Weight quantization</p>
+    </article>
+    <p class="win-foot"><a href="https://github.com/sirineamrane" target="_blank" rel="noopener">More on github.com/sirineamrane ↗</a></p>
+    </div>
+    <div class="tab-pane" data-pane="res" hidden>
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Machine Learning for Bronchiolitis Severity Prediction in Infants</h3>
+        <span class="badge">in progress</span>
+      </div>
+      <p>An ongoing research project at CHU Mustapha Bacha (Algiers), Pediatric Service, applying machine learning to predict bronchiolitis severity and clinical outcomes in infants. Conducted in collaboration with an Assistant Professor in Pediatrics, the project explores how predictive models can support triage and decision-making in a real-world hospital setting.</p>
+      <p class="tags">Machine Learning · Clinical Data · Pediatrics · Python</p>
+    </article>
+    <p class="win-foot"><a href="https://scholar.google.com/citations?user=sirineamrane" target="_blank" rel="noopener">Google Scholar ↗</a></p>
+    </div>
+  </template>
+
+  <template id="tpl-hobbies" data-title="When I'm not on my computer" data-w="500">
+    <div class="folder-path">~/not_on_my_computer</div>
+    <div class="hobbies">
+      <article class="entry"><div class="entry-head"><span class="num">❖</span><h3>Collecting antiquities</h3></div>
+        <p>I collect antiquities, especially Eastern Roman (Byzantine) and Numidian pieces, and more broadly the art of the Mediterranean world. I love how much an object says about the people, the power and the beliefs of its time.</p></article>
+      <article class="entry"><div class="entry-head"><span class="num">♪</span><h3>Violin</h3></div>
+        <p>I'm a violinist, classically trained. Years of practice, and it's still one of the things that grounds me the most.</p></article>
+      <article class="entry"><div class="entry-head"><span class="num">⊙</span><h3>Cars</h3></div>
+        <p>Learning to repair cars and engines in a garage in the Paris suburbs. Two years in, mostly focused on mechanics and bodywork. Old and collector cars on the side.</p></article>
+      <article class="entry"><div class="entry-head"><span class="num">◈</span><h3>Defense &amp; DefTech</h3></div>
+        <p>Defense technology, dual-use systems, the intersection of engineering and strategy. I follow the field closely.</p></article>
+      <article class="entry"><div class="entry-head"><span class="num">◉</span><h3>Low-Level Security</h3></div>
+        <p>Where my journey in CS started. I love system and low-level security, CPU/RAM/kernel internals. Beyond the skills, it builds a mindset: deconstruct what's in front of you, find what's underneath, find the workaround, and don't stop when it stops making sense.</p></article>
+    </div>
+  </template>
+
+  <template id="tpl-music" data-title="record_player" data-w="540">
+    <div class="turntable">
+      <div class="deck" id="deck">
+        <div class="platter"><div class="record" id="record" style="--label:#e9c46a"><span class="record-label" id="recordLabel">pick a record ↓</span></div></div>
+        <div class="tonearm"><span class="arm-pivot"></span><span class="arm"></span><span class="arm-head"></span></div>
+        <div class="deck-controls">
+          <button class="deck-btn" id="deckPlay" aria-label="Play or pause">▶ / ❚❚</button>
+          <span class="deck-speed">33⅓</span>
+        </div>
+      </div>
+      <p class="now-playing" id="nowPlaying">no record on the platter</p>
+      <div class="crate">
+        <button class="sleeve sleeve-stripes" data-uri="spotify:track:1vZx63YQvsEvBnxZjcZrW3" data-title="Échos de la Casbah" data-artist="Shems Bendali" style="--c1:#c8553d;--c2:#e9c46a">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Échos de la Casbah</span><span class="sleeve-artist">Shems Bendali</span>
+        </button>
+        <button class="sleeve sleeve-dots" data-uri="spotify:track:5QO3UJc1gF1ummP75n2b3R" data-title="Goca Dünya" data-artist="Altın Gün" style="--c1:#2f3b8f;--c2:#e76f51">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Goca Dünya</span><span class="sleeve-artist">Altın Gün</span>
+        </button>
+        <button class="sleeve sleeve-rays" data-uri="spotify:track:0DybLs6eTBmVOeJEGBOhwN" data-title="Tango" data-artist="Soapkills" style="--c1:#111;--c2:#f4a261">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Tango</span><span class="sleeve-artist">Soapkills</span>
+        </button>
+        <button class="sleeve sleeve-plain" data-uri="spotify:track:2Z28ji2AkaAskawlme3Kl3" data-title="Libertango" data-artist="SpiriTango Quartet" style="--c1:#6a4c93;--c2:#f1faee">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Libertango</span><span class="sleeve-artist">SpiriTango Quartet</span>
+        </button>
+        <button class="sleeve sleeve-stripes" data-uri="spotify:track:64Ny7djQ6rNJspquof2KoX" data-title="Hound Dog" data-artist="Elvis Presley" style="--c1:#e63946;--c2:#111">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Hound Dog</span><span class="sleeve-artist">Elvis Presley</span>
+        </button>
+        <button class="sleeve sleeve-dots" data-uri="spotify:track:6M2ZYgZ2cdu5oCHGI8wamV" data-title="Où va le monde" data-artist="La Femme" style="--c1:#2a9d8f;--c2:#fef49c">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Où va le monde</span><span class="sleeve-artist">La Femme</span>
+        </button>
+        <button class="sleeve sleeve-rays" data-uri="spotify:track:6lbkdQ51nx1XPMGoiG3BZ6" data-title="Cool Colorado" data-artist="La Femme" style="--c1:#264653;--c2:#e9c46a">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Cool Colorado</span><span class="sleeve-artist">La Femme</span>
+        </button>
+        <button class="sleeve sleeve-plain" data-uri="spotify:track:5M93fqN6b9HNmfQGmXlqdu" data-title="La femme chocolat" data-artist="Olivia Ruiz" style="--c1:#8d0801;--c2:#f2cc8f">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">La femme chocolat</span><span class="sleeve-artist">Olivia Ruiz</span>
+        </button>
+        <button class="sleeve sleeve-stripes" data-uri="spotify:track:2dALvck73iimdQBrGAuaNo" data-title="Pasadena" data-artist="La Femme" style="--c1:#ffb703;--c2:#023047">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Pasadena</span><span class="sleeve-artist">La Femme</span>
+        </button>
+        <button class="sleeve sleeve-rays" data-uri="spotify:track:7AQSnI0NylqRyXJTvN1Aku" data-title="Sacatela" data-artist="La Femme" style="--c1:#3a86ff;--c2:#ff006e">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Sacatela</span><span class="sleeve-artist">La Femme</span>
+        </button>
+        <button class="sleeve sleeve-dots" data-uri="spotify:track:6JrdtPZ6zwazByn93KX937" data-title="Perpetuum mobile" data-artist="Novácek · Itzhak Perlman" style="--c1:#1b1b1b;--c2:#d4b87e">
+          <span class="sleeve-art"></span><span class="peek"></span>
+          <span class="sleeve-title">Perpetuum mobile</span><span class="sleeve-artist">Novácek · Itzhak Perlman</span>
+        </button>
+      </div>
+      <div class="spotify-slot"><div id="spotifyEmbed"></div></div>
+    </div>
+  </template>
+
+  <template id="tpl-cv" data-title="CV.pdf" data-w="500">
+    <div class="doc doc-paper">
+      <h3>Rania-Sirine Amrane</h3>
+      <dl class="facts">
+        <dt>Agentic engineering</dt><dd>Multi-agent orchestration, knowledge graphs, memory management, RAG &amp; retrieval (hybrid, embeddings, reranking), inference optimization (quantization, KV cache, local), eval harnesses, ReAct, Graph RAG, LangGraph</dd>
+        <dt>Agentic AI security</dt><dd>Architectural defences &amp; threat modelling, OWASP, MITRE, red teaming (router eval, LLM judge, tool use, RAG, memory &amp; index, runtime controls, tool chains), prompt injection, circuit breakers, sandboxing, human-in-the-loop</dd>
+        <dt>LLM &amp; model security</dt><dd>Adversarial RAG poisoning, adversarial prompt generation, token attack detection</dd>
+        <dt>OS &amp; low-level</dt><dd>OS internals (syscalls, memory protection, privilege escalation), process injection, sandboxing, YARA, Volatility, eBPF</dd>
+      </dl>
+      <dl class="facts">
+        <dt>Education</dt><dd>BSc (Hons) Computer Science, University of Hertfordshire · 2026 – 2027<br>Advanced Diploma in Infrastructure, Systems &amp; Networks, Institut européen de formation en ingénierie informatique, Paris · 2023 – 2025<br>French Baccalauréat ES, Mathematics · 2017</dd>
+        <dt>Languages</dt><dd>French · English · German (B2)</dd>
+      </dl>
+      <p class="muted">Full CV on request, just <a href="mailto:ra26aag@herts.ac.uk">e-mail me</a>.</p>
+    </div>
+  </template>
+
+  <template id="tpl-contact" data-title="Send me a message" data-w="460">
+    <div class="mail">
+      <div class="mail-row"><span>To:</span> <a href="mailto:ra26aag@herts.ac.uk">ra26aag@herts.ac.uk</a></div>
+      <div class="mail-row"><span>Subject:</span> Let's talk.</div>
+      <p class="mail-body">Whether it's an internship, research, collaboration, or just a good conversation about agents, malware or low-level security, my inbox is open.</p>
+      <div class="mail-actions">
+        <a class="btn" href="mailto:ra26aag@herts.ac.uk">Send e-mail ↗</a>
+      </div>
+      <p class="mail-also">or find me here</p>
+      <ul class="link-list">
+        <li><a href="https://github.com/sirineamrane" target="_blank" rel="noopener"><span class="ico ico-link"><i>GH</i></span><span>GitHub<em>github.com/sirineamrane</em></span></a></li>
+        <li><a href="https://linkedin.com/in/sirineamrane" target="_blank" rel="noopener"><span class="ico ico-link"><i>in</i></span><span>LinkedIn<em>linkedin.com/in/sirineamrane</em></span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=sirineamrane" target="_blank" rel="noopener"><span class="ico ico-link"><i>GS</i></span><span>Google Scholar<em>scholar.google.com</em></span></a></li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-ghidra" data-title="Ghidra — CodeBrowser: curiosity.exe" data-w="560">
+    <div class="tool-bar"><span>Listing</span><span class="on">Decompile: main</span><span>Symbol Tree</span></div>
+<pre class="term term-light"><span class="c">/* WARNING: Removing unreachable block (ram,0x00401a3c) */</span>
+
+<span class="k">undefined8</span> <span class="f">main</span>(<span class="k">int</span> argc,<span class="k">char</span> **argv)
+{
+  <span class="k">int</span> iVar1;
+  <span class="k">long</span> lVar2;
+
+  lVar2 = <span class="f">open_system</span>(<span class="s">"how_it_actually_works"</span>);
+  <span class="k">while</span> (lVar2 != 0) {
+    iVar1 = <span class="f">read_the_disassembly</span>(lVar2);
+    <span class="k">if</span> (iVar1 == UNDERSTOOD) <span class="k">break</span>;
+    lVar2 = <span class="f">go_one_layer_deeper</span>(lVar2);
+  }
+  <span class="k">return</span> <span class="n">0x5149</span>;  <span class="c">// "SI"</span>
+}</pre>
+  </template>
+
+  <template id="tpl-x64dbg" data-title="x64dbg — curiosity.exe [paused]" data-w="560">
+    <div class="split">
+<pre class="term"><span class="hl">→ 00007FF6`1A2B1004  48:83EC 20      sub rsp,20</span>
+  00007FF6`1A2B1008  48:8D0D F11F00  lea rcx,[<span class="s">"curiosity"</span>]
+  00007FF6`1A2B100F  E8 6C000000     call &lt;think&gt;
+  00007FF6`1A2B1014  85C0            test eax,eax
+  00007FF6`1A2B1016  74 0C           je 1A2B1024
+  00007FF6`1A2B1018  E8 83000000     call &lt;build_from_scratch&gt;
+  00007FF6`1A2B101D  EB E1           jmp 1A2B1000</pre>
+<pre class="term regs">RAX <span class="n">0000000000005149</span>
+RBX <span class="n">0000000000000000</span>
+RCX <span class="n">00007FF61A2B3000</span>
+RDX <span class="n">0000000000000001</span>
+RSP <span class="n">000000E4C8AFF7A0</span>
+RIP <span class="hl">00007FF61A2B1004</span>
+
+ZF 0  CF 0  OF 0</pre>
+    </div>
+    <p class="tool-status">Paused · INT3 breakpoint at main+4</p>
+  </template>
+
+  <template id="tpl-sysmon" data-title="Event Viewer — Sysmon/Operational" data-w="680">
+    <table class="tbl">
+      <thead><tr><th>Time</th><th>Event ID</th><th>Task</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>19:02:11</td><td>1</td><td>Process Create</td><td>curiosity.exe → powershell.exe -nop -w hidden</td></tr>
+        <tr><td>19:02:12</td><td>7</td><td>Image Loaded</td><td>amsi.dll loaded by powershell.exe</td></tr>
+        <tr class="sel"><td>19:02:12</td><td>8</td><td>CreateRemoteThread</td><td>powershell.exe → explorer.exe (unbacked)</td></tr>
+        <tr><td>19:02:13</td><td>10</td><td>Process Access</td><td>explorer.exe → lsass.exe (0x1010)</td></tr>
+        <tr><td>19:02:14</td><td>22</td><td>DNS Query</td><td>explorer.exe → update-check.example.net</td></tr>
+        <tr><td>19:02:15</td><td>1</td><td>Process Create</td><td>sirine.exe → pe-sieve.exe /pid 4242 /shellc</td></tr>
+      </tbody>
+    </table>
+    <p class="tool-status">6 events · filter: fileless chain · rule: unbacked remote thread → triage</p>
+  </template>
+
+  <template id="tpl-volatility" data-title="Volatility 3 — memory.raw" data-w="600">
+<pre class="term">$ vol -f memory.raw windows.pslist
+Volatility 3 Framework 2.x
+PID    PPID   ImageFileName      Threads  CreateTime
+4      0      System             142      2026-11-15 08:00:01
+612    4      smss.exe           2        2026-11-15 08:00:02
+4242   612    curiosity.exe      <span class="n">64</span>       2026-11-15 08:00:03
+1730   4242   violin.exe         4        2026-11-15 19:30:00
+2025   4242   cuda_kernels.exe   <span class="n">1024</span>     2026-11-15 09:12:44
+3131   4242   garage_paris.exe   2        2026-11-15 10:00:00
+<span class="hl">$ _</span></pre>
+  </template>
+
+  <template id="tpl-remnux" data-title="Terminal — remnux@lab" data-w="560">
+<pre class="term"><span class="p">remnux@lab:~$</span> file sirine.bin
+sirine.bin: PE32+ executable (console) x86-64, for MS Windows
+<span class="p">remnux@lab:~$</span> sha256sum sirine.bin
+5149524e45...c0ffee  sirine.bin
+<span class="p">remnux@lab:~$</span> strings -n 8 sirine.bin | head -4
+insight, not numbers
+build_from_scratch
+go_one_layer_deeper
+don't stop when it stops making sense
+<span class="p">remnux@lab:~$</span> <span class="blink">█</span></pre>
+  </template>
+
+  <template id="tpl-trash" data-title="Trash" data-w="320">
+    <ul class="trash-list">
+      <li>segfault_at_3am.log</li>
+      <li>impostor_syndrome.exe</li>
+      <li>print_debugging_v47.py</li>
+      <li>"it works on my machine".txt</li>
+    </ul>
+    <button class="btn btn-ghost" id="emptyTrash">Empty Trash</button>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
